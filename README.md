@@ -1,4 +1,5 @@
--cd ~/taller_convex_hull/build
+"cd ~/taller_convex_hull/build"
 
--cmake .. && make -j4
--./convex_hull
+"cmake .. && make -j4"
+
+"./convex_hull"
