@@ -1,0 +1,3 @@
+/home/johan/taller_convex_hull/build/CMakeFiles/convex_hull.dir
+/home/johan/taller_convex_hull/build/CMakeFiles/edit_cache.dir
+/home/johan/taller_convex_hull/build/CMakeFiles/rebuild_cache.dir
